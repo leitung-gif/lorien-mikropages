@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="LORIEN">
+  <title>LORIEN</title>
+  <!-- Favicon mit Dunkelvariante (21.10.2026). Geometrie wie /assets/lorien-mark.svg -->
+  <style>.w{fill:#32332d}@media (prefers-color-scheme:dark){.w{fill:#f6f3ee}}</style>
+  <rect x="16" y="16" width="208" height="208" fill="none" stroke="#D4702A" stroke-width="32"/>
+  <path class="w" d="M45,51 H83 V157 H195 V195 H45 Z"/>
+</svg>

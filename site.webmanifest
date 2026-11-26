@@ -1,0 +1,29 @@
+{
+  "name": "LORIEN, Sinan Güzelsahin, Aarau",
+  "short_name": "LORIEN",
+  "start_url": "/lorien-mikropages/",
+  "display": "standalone",
+  "background_color": "#fcf9f5",
+  "theme_color": "#16160f",
+  "lang": "de-CH",
+  "icons": [
+    {
+      "src": "/lorien-mikropages/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/lorien-mikropages/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/lorien-mikropages/assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
